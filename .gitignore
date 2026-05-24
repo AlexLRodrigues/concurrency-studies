@@ -1,0 +1,78 @@
+# =============================================================================
+# .gitignore — Concurrency Studies in C
+# =============================================================================
+
+# ─── Binários compilados (targets do Makefile) ───────────────────────
+01_mutex/mutex
+02_semaphore/semaphore
+03_condition_variable/condition_variable
+04_rwlock/rwlock
+05_barrier/barrier
+
+# ─── Artefatos de compilação C/C++ ───────────────────────────────────
+*.o
+*.a
+*.so
+*.out
+a.out
+
+# ─── Arquivos de debug e análise ─────────────────────────────────────
+*.dSYM/          # macOS debug symbols
+*.su             # GCC stack usage
+*.idb
+*.pdb            # MSVC debug database
+
+# Saída de ferramentas de análise
+valgrind.log
+callgrind.out.*
+cachegrind.out.*
+massif.out.*
+gmon.out         # gprof
+
+# ─── IDEs e editores ─────────────────────────────────────────────────
+
+# VS Code
+.vscode/
+
+# CLion / JetBrains
+.idea/
+cmake-build-*/
+
+# Vim / Neovim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+\#*\#
+.\#*
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+DerivedData/
+
+# ─── Sistema operacional ─────────────────────────────────────────────
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# ─── Temporários e logs ──────────────────────────────────────────────
+*.log
+*.tmp
+*.temp
